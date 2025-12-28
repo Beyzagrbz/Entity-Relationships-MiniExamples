@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="1-DbFirstProject/1-Entity-DbFirstProject.csproj" />
+  <Project Path="2-Entity-CodeFirst/2-Entity-CodeFirst.csproj" />
+  <Project Path="3-Entity-Relationship/3-Entity-Relationship.csproj" />
+  <Project Path="4-Mini-ECommerce/4-Mini-ECommerce.csproj" Id="af1322af-94cc-45ff-a814-feb0bf74aa08" />
+  <Project Path="5-MiniBankingApp/5-MiniBankingApp.csproj" Id="bbb79bb5-e42d-4413-9738-ff85b418ac26" />
+</Solution>
